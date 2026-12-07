@@ -1,0 +1,2 @@
+{"agent_id": "3cfc9402-d722-4dd9-8664-6712a9753160", "message_id": "00aca8ba-ebd2-40a7-b25f-4651041c0c54", "created_at": 1796616108, "input_tokens": 1300497, "output_tokens": 8892, "model": "ipnext/avocado-5.16-v1"}
+{"agent_id": "6998d648-fbac-422c-a2c2-b08e5dce041e", "message_id": "cda86a6f-0a9b-4d24-97c7-828188babb22", "created_at": 1796616028, "input_tokens": 4317250, "output_tokens": 22990, "model": "ipnext/avocado-5.17-v2"}
